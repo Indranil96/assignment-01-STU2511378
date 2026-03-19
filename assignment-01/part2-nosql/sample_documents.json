@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Laptop",
+    "category": "Electronics",
+    "price": 55000,
+    "brand": "Dell",
+    "specs": {
+      "ram": "16GB",
+      "storage": "512GB SSD"
+    }
+  },
+  {
+    "name": "T-Shirt",
+    "category": "Clothing",
+    "price": 1200,
+    "sizes": ["S", "M", "L"],
+    "material": "Cotton"
+  },
+  {
+    "name": "Milk",
+    "category": "Groceries",
+    "price": 60,
+    "expiry_date": "2025-01-10",
+    "nutrition": {
+      "protein": "3g",
+      "fat": "4g"
+    }
+  }
+]
